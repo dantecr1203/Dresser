@@ -21,7 +21,7 @@ jobs:
           test -d extraido/Drizer
           cp -R extraido/Drizer/. .
 
-        - name: Corregir Java y Kotlin
+      - name: Corregir Java y Kotlin
         run: |
           cat >> app/build.gradle.kts <<'EOF'
 
